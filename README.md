@@ -23,7 +23,7 @@ Replace `YOUR-USERNAME` with the GitHub account that hosts the repository. You c
 
 ## Credits
 
-The wallpaper is by [Tessa Rampersad on Unsplash](https://unsplash.com/photos/5toRIWF2GUY). It is included under the Unsplash License. The palette and theme configuration were created for this theme.
+Wallpaper: [Green Christmas Tree](https://unsplash.com/photos/green-christmas-tree-5toRIWF2GUY) by [Tessa Rampersad (@t_rampersad)](https://unsplash.com/@t_rampersad). Used under the [Unsplash License](https://unsplash.com/license). The palette and theme configuration were created for this theme.
 
 ## License
 
