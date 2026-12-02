@@ -2,14 +2,14 @@
 
 A dark, festive Omarchy theme with a warm red and gold palette.
 
-![Christmas 2026 theme preview](preview.jpg)
+![Christmas 2026 theme preview](preview.png)
 
 ## Contents
 
 - `colors.toml` — theme palette
 - `icons.theme` — Yaru icon color variant
 - `backgrounds/` — Christmas wallpaper
-- `preview.jpg` — theme preview
+- `preview.png` — theme preview
 
 ## Install
 
