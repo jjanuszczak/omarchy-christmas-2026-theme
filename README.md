@@ -27,4 +27,4 @@ Wallpaper: [Green Christmas Tree](https://unsplash.com/photos/green-christmas-tr
 
 ## License
 
-No license has been specified for the theme files. The wallpaper is subject to the Unsplash License.
+The original theme palette and configuration files are licensed under the MIT License; see [LICENSE](LICENSE). The wallpaper is by Tessa Rampersad and is provided under the [Unsplash License](https://unsplash.com/license), which remains separate from the theme's MIT license.
